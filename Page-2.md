@@ -1,1 +1,1 @@
-My page 2
+My page 2.
